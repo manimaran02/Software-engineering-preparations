@@ -23,7 +23,6 @@
 // All the integers in nums are unique.
 // nums is sorted in ascending order.
 
-
 public class BinarySearch {
     
     public static int search(int[] nums,int target){
