@@ -9,28 +9,28 @@ Time complexity describes how the number of operations performed by an algorithm
 
 Compare all five complexities
     This is the most important comparison to remember.
-    Complexity	Name	Example
-    O(1)	Constant	Array index access
-    O(log n)	Logarithmic	Binary Search
-    O(n)	Linear	Linear Search
-    O(n log n)	Linearithmic	Merge Sort
-    O(n²)	Quadratic	Nested loops
+ ##   Complexity	         Name	         Example
+        O(1)	             Constant	     Array index access
+        O(log n)	         Logarithmic	 Binary Search
+        O(n)	             Linear	         Linear Search
+        O(n log n)	         Linearithmic	 Merge Sort
+        O(n²)	             Quadratic	     Nested loops
 
 How do they grow as input increases?
 The following table shows approximate operation counts.
-Input size(n)	      O(1)	       O(log₂ n)	    O(n)	     O(n log₂ n)	     O(n²)
-10	                   1	          3	             10	             33	              100
-100	                   1	          7	             100	         664	          10,000
-1,000	               1	          10	         1,000	         9,966	          1,000,000
-10,000	               1	          14	         10,000	         132,877	      100,000,000
-100,000	               1	          17	         100,000	     1,660,964	      10,000,000,000
+## Input size(n)	      O(1)	       O(log₂ n)	    O(n)	     O(n log₂ n)	     O(n²)
+    10	                   1	          3	             10	             33	              100
+    100	                   1	          7	             100	         664	          10,000
+    1,000	               1	          10	         1,000	         9,966	          1,000,000
+    10,000	               1	          14	         10,000	         132,877	      100,000,000
+    100,000	               1	          17	         100,000	     1,660,964	      10,000,000,000
 
 Notice how quickly O(n²) grows compared with O(n log n).
 
 For large input sizes, choosing the right algorithm can make an enormous difference.
 
 
-9. How to identify time complexity from code
+How to identify time complexity from code
 This is especially important in technical interviews.
 
 Let's understand some common patterns.
@@ -283,4 +283,3 @@ Best	O(1)
 Average	O(n)
 Worst	O(n)
 
-Interview tip: Unless specified otherwise, Big-O analysis often refers to the worst-case time complexity. Always check the problem and state your assumption.

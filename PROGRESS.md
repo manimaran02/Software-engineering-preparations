@@ -1,2 +1,2 @@
-## Day	                       Topic	               ## Java	           ## C++	            ## DSA	               ## Status
-   01	                       Big-O	                In progress	        In progress	         In progress	        Learning
+## Day	                       Topic	                 Java	                   In progress	              Learning
+   01                           
